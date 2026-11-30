@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vellum: a Minecraft mod loader with hot reload</title>
+<meta name="description" content="Vellum is a Minecraft mod loader that runs on a stock JVM, loads Fabric and Quilt mods, and reboots the game in-process so mods change without restarting.">
+<meta property="og:title" content="Vellum">
+<meta property="og:description" content="Add, change or remove Minecraft mods without closing the game.">
+<meta property="og:image" content="assets/social-preview.png">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="./"><img src="assets/logo-64.png" onerror="this.src='assets/logo-256.png'" alt="" width="28" height="28">Vellum</a>
+  <nav>
+    <a href="https://github.com/VellumMC/vellum/blob/main/ROADMAP.md">Roadmap</a>
+    <a href="#build">Build</a>
+    <a href="#" aria-disabled="true" title="Coming soon">Wiki</a>
+    <a class="icon" href="https://github.com/VellumMC/vellum" aria-label="GitHub">
+      <svg viewBox="0 0 16 16" width="22" height="22" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    </a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Vellum</h1>
+      <p class="lead">A Minecraft mod loader that runs on a stock JVM and reloads your mods without closing the game.</p>
+      <div class="actions">
+        <a class="btn primary" href="#build">Quick Start</a>
+        <a class="btn" href="https://github.com/VellumMC/vellum">GitHub</a>
+        <a class="btn" href="https://github.com/VellumMC/vellum/blob/main/ROADMAP.md">Roadmap</a>
+      </div>
+      <p class="status">Early development. Nothing here is a finished launcher yet.</p>
+    </div>
+    <div class="hero-art"><img src="assets/logo-512.png" alt="Vellum logo" width="320" height="320"></div>
+  </section>
+
+  <section class="grid" aria-label="Features">
+    <article><h2>Stock JVM</h2><p>No custom runtime and no patched Java. Vellum runs on JDK 25 and uses the JDK ClassFile API to do its own bytecode work.</p></article>
+    <article><h2>Fabric and Quilt mods</h2><p>Load existing Fabric and Quilt jars, with the Fabric Loader API surface provided by Vellum itself. A real 181-mod pack already reaches the world.</p></article>
+    <article><h2>Its own Mixin weaver</h2><p>Injects, redirects, wraps, shadows, accessors and MixinExtras are woven by Vellum, so mod mixins keep working.</p></article>
+    <article><h2>Generation reboot</h2><p>Restart the whole game in-process while the window stays open. Old generations are unloaded, so memory stays flat across cycles.</p></article>
+    <article><h2>Live mod swapping</h2><p>Change a mod jar and Vellum swaps methods and reloads resources on the fly, and refuses changes it cannot apply safely.</p></article>
+    <article><h2>Open source</h2><p>Licensed LGPL-3.0-or-later. Packs, a Prism launcher patch and server-requested mod install are in the works.</p></article>
+  </section>
+
+  <section class="build" id="build">
+    <h2>Build it</h2>
+    <p>Vellum needs JDK 25. The game hooks compile against Minecraft, which the repository does not contain, so point <code>VELLUM_MC</code> at your own copy.</p>
+    <pre><code>git clone https://github.com/VellumMC/vellum
+cd vellum
+./build.sh core    <span class="c"># compile the loader, build/vellum.jar</span>
+./build.sh test    <span class="c"># unit tests, no game files needed</span>
+./build.sh hooks   <span class="c"># game hooks, needs Minecraft files</span></code></pre>
+  </section>
+</main>
+
+<footer>
+  <span>Vellum is licensed LGPL-3.0-or-later. Not affiliated with Mojang or Microsoft.</span>
+  <a href="https://github.com/VellumMC/vellum">GitHub</a>
+</footer>
+</body>
+</html>
