@@ -4,6 +4,19 @@
   "name": "Vellum",
   "versions": [
     {
+      "version": "0.0.4-test",
+      "type": "snapshot",
+      "releaseTime": "2026-12-01T08:50:45+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "26.3"
+        }
+      ],
+      "recommended": false,
+      "sha256": "8714f4f13e74db3ad042eb374bca09cdbcc4005d711e6b890b7cfe7ee8c6ff29"
+    },
+    {
       "version": "0.0.3-test",
       "type": "snapshot",
       "releaseTime": "2026-12-01T08:46:33+00:00",
