@@ -1,0 +1,34 @@
+{
+  "formatVersion": 1,
+  "uid": "//vellummc.github.io/m",
+  "name": "Vellum",
+  "version": "0.0.1-test",
+  "type": "snapshot",
+  "releaseTime": "2026-12-01T03:07:18+00:00",
+  "order": 10,
+  "mcVersion": "26.3",
+  "requires": [
+    {
+      "uid": "net.minecraft",
+      "equals": "26.3"
+    }
+  ],
+  "mainClass": "vellum.launch.ClientMain",
+  "+jvmArgs": [
+    "-XX:SoftRefLRUPolicyMSPerMB=0",
+    "--enable-native-access=ALL-UNNAMED"
+  ],
+  "libraries": [
+    {
+      "name": "net.vellum:vellum-client:0.0.1-test",
+      "downloads": {
+        "artifact": {
+          "path": "net/vellum/vellum-client/0.0.1-test/vellum-client-0.0.1-test.jar",
+          "url": "https://github.com/VellumMC/Vellum/releases/download/0.0.1-test/vellum-client-0.0.1-test.jar",
+          "sha1": "edd353bafbf981c6fc1f81a7123399d1d704b8bf",
+          "size": 1513341
+        }
+      }
+    }
+  ]
+}
