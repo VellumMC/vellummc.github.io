@@ -4,6 +4,214 @@
   "name": "Vellum",
   "versions": [
     {
+      "version": "0.0.43-test+26.2",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "26.2"
+        }
+      ],
+      "recommended": false,
+      "sha256": "03b2b43ce7943173ede7d1717c543badec90540713ac39c6809bf87f5ca54a1a"
+    },
+    {
+      "version": "0.0.43-test+26.1.2",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "26.1.2"
+        }
+      ],
+      "recommended": false,
+      "sha256": "72a84d68ee4d33d50c799a4d4cbca24d5ebae5bce4b7f5b981dc5a526e438010"
+    },
+    {
+      "version": "0.0.43-test+26.1.1",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "26.1.1"
+        }
+      ],
+      "recommended": false,
+      "sha256": "777d2526e87a923ff04cc56955c57e1dba48cd4d948354d25a125f7fd23d9218"
+    },
+    {
+      "version": "0.0.43-test+26.1",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "26.1"
+        }
+      ],
+      "recommended": false,
+      "sha256": "ee9f1f68f6f5a828b649d1e004d59047082c710b2aad14b4f4941059d4b8e1ba"
+    },
+    {
+      "version": "0.0.43-test+1.21.11",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.11"
+        }
+      ],
+      "recommended": false,
+      "sha256": "6d64fd3ac9e88ee814a3d73170517b6bd76a891b036b495b3b29663d3b6f0eea"
+    },
+    {
+      "version": "0.0.43-test+1.21.10",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.10"
+        }
+      ],
+      "recommended": false,
+      "sha256": "7eccd81e76e2062b9e7d1b6448d12aa724acd3d40045ed0686b208e1cd6baab3"
+    },
+    {
+      "version": "0.0.43-test+1.21.9",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.9"
+        }
+      ],
+      "recommended": false,
+      "sha256": "438342b534087cb43d49341db24c4de802809663eae5901dac0f9344abe9a4ac"
+    },
+    {
+      "version": "0.0.43-test+1.21.8",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.8"
+        }
+      ],
+      "recommended": false,
+      "sha256": "fab257853ea36e04c2ff12e3933f2b7934c77b33f15718b79d172e0f62228749"
+    },
+    {
+      "version": "0.0.43-test+1.21.7",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.7"
+        }
+      ],
+      "recommended": false,
+      "sha256": "bf7a5b22976279d8353dc15713ccf960275106281db3b27f6125b5eed8327046"
+    },
+    {
+      "version": "0.0.43-test+1.21.6",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.6"
+        }
+      ],
+      "recommended": false,
+      "sha256": "f0b965abc5c6d7126eec9119e27420d1210881fb0e02ae45293d853773741f79"
+    },
+    {
+      "version": "0.0.43-test+1.21.5",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.5"
+        }
+      ],
+      "recommended": false,
+      "sha256": "cb079f111b1ec4372031360b354b8dfc147fd0dca60ee2887db44ab880b4086b"
+    },
+    {
+      "version": "0.0.43-test+1.21.4",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.4"
+        }
+      ],
+      "recommended": false,
+      "sha256": "e90c77f0a15b890b7483c90916d463d2575603fd11a6640b6044969ed29793ca"
+    },
+    {
+      "version": "0.0.43-test+1.21.3",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.3"
+        }
+      ],
+      "recommended": false,
+      "sha256": "65a578bd903d5b2c85120e990394839bcc62b0938415c8313900fddb0d78f7b7"
+    },
+    {
+      "version": "0.0.43-test+1.21.2",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.2"
+        }
+      ],
+      "recommended": false,
+      "sha256": "883c6d82ea0c14fd46f5eec184d459185eb060135884b26b5f5f0a0120933527"
+    },
+    {
+      "version": "0.0.43-test+1.21.1",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.1"
+        }
+      ],
+      "recommended": false,
+      "sha256": "829e23ed175e66829a1167cdeb2d2c897eb0469b22fc37ab8e0a29c538690ad2"
+    },
+    {
+      "version": "0.0.43-test",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T14:50:20+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "26.3"
+        }
+      ],
+      "recommended": false,
+      "sha256": "31beeb4a581e8713e3bb3ab531ac7d84413b949c960818131f2b4cc9689f595a"
+    },
+    {
       "version": "0.0.42-test+26.2",
       "type": "snapshot",
       "releaseTime": "2026-12-03T13:04:49+00:00",
