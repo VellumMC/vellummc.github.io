@@ -4,6 +4,32 @@
   "name": "Vellum",
   "versions": [
     {
+      "version": "0.0.41-test+1.21.11",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T11:33:17+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "1.21.11"
+        }
+      ],
+      "recommended": false,
+      "sha256": "56e240ecd9da74f5ce99f829e9deae2a4c264dc38d2a10d90276fd410a576bdd"
+    },
+    {
+      "version": "0.0.41-test",
+      "type": "snapshot",
+      "releaseTime": "2026-12-03T11:33:17+00:00",
+      "requires": [
+        {
+          "uid": "net.minecraft",
+          "equals": "26.3"
+        }
+      ],
+      "recommended": false,
+      "sha256": "bb466458b513b82b406a34e79c283b0825a959f3b908ad1fc45d4c5b4f78570a"
+    },
+    {
       "version": "0.0.40-test+1.21.11",
       "type": "snapshot",
       "releaseTime": "2026-12-03T10:30:54+00:00",
