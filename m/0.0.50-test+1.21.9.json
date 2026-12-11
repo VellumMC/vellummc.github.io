@@ -4,7 +4,7 @@
   "name": "Vellum",
   "version": "0.0.50-test+1.21.9",
   "type": "snapshot",
-  "releaseTime": "2026-12-11T08:52:54+00:00",
+  "releaseTime": "2026-12-11T09:49:54+00:00",
   "order": 10,
   "mcVersion": "1.21.9",
   "requires": [
@@ -30,8 +30,8 @@
         "artifact": {
           "path": "net/vellum/vellum-client/0.0.50-test/vellum-client-0.0.50-test.jar",
           "url": "https://github.com/VellumMC/Vellum/releases/download/0.0.50-test/vellum-client-0.0.50-test.jar",
-          "sha1": "796ec52cd8b474d98bc4cc67e945f463e47afc41",
-          "size": 10292996
+          "sha1": "3ecb868ecd6c36d370f83d4ba5947bfd672ba2fa",
+          "size": 10576276
         }
       }
     }
